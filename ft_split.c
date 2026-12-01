@@ -3,98 +3,84 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilmjbou <ilmajbou@student.1337.ma>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/27 15:35:40 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/10/28 12:35:15 by ilmajbou         ###   ########.fr       */
+/*   Created: 2026/11/30 19:40:19 by ilmjbou           #+#    #+#             */
+/*   Updated: 2026/11/30 22:22:01 by ilmjbou          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	is_sep(char c, char charset)
+static int	ft_count_words(const char *str, char sep)
 {
-	if (c == charset)
-		return (1);
-	return (0);
-}
-
-static int	count_words(char const *str, char charset)
-{
-	int	x;
 	int	count;
+	int	x;
 
 	x = 0;
 	count = 0;
 	while (str[x] != '\0')
 	{
-		while (str[x] != '\0' && is_sep(str[x], charset))
-			x++;
-		if (str[x] != '\0')
-		{
+		if ((x == 0 && str[x] != sep)
+			|| (x > 0 && str[x] != sep && str[x - 1] == sep))
 			count++;
-			while (str[x] != '\0' && !is_sep(str[x], charset))
-				x++;
-		}
+		x++;
 	}
 	return (count);
 }
 
-static char	*alloc_word(char const *str, char charset)
+static int	ft_free(char **array, int filled)
 {
-	char	*word;
-	int	x;
-	int	len;
-
-	len = 0;
-	while (str[len] != '\0' && !is_sep(str[len], charset))
-		len++;
-	word = (char *)malloc(sizeof(char) * (len + 1));
-	if (!word)
-		return (NULL);
-	x = 0;
-	while (x < len)
+	while (filled > 0)
 	{
-		word[x] = str[x];
-		x++;
+		filled--;
+		free(array[filled]);
 	}
-	word[x] = '\0';
-	return (word);
+	free(array);
+	return (1);
 }
 
-static void free_array(char **arr, int y)
+static int	ft_fill_array(char **array, const char *str, char sep, int count)
 {
-	
+	int		x;
+	int		len;
+	int		array_index;
+	char	*word;
+
+	x = 0;
+	array_index = 0;
+	while (array_index < count)
+	{
+		len = 0;
+		while (str[x] != '\0' && str[x] == sep)
+			x++;
+		while (str[x] && str[x] != sep)
+		{
+			len++;
+			x++;
+		}
+		word = malloc(sizeof(char) * (len + 1));
+		if (!word)
+			return (ft_free(array, array_index));
+		ft_strlcpy(word, &str[x - len], len + 1);
+		array[array_index++] = word;
+	}
+	return (0);
 }
 
 char	**ft_split(char const *s, char c)
 {
-	char	**arr;
-	int	x;
-	int	y;
+	char	**array;
+	int		words_count;
 
-	arr = (char **)malloc(sizeof(char *) * (count_words(s, c) + 1));
-	if (!arr)
+	if (!s)
 		return (NULL);
-	x = 0;
-	y = 0;
-	while (s[x] != '\0')
-	{
-		while (s[x] != '\0' && is_sep(s[x], c))
-			x++;
-		if (s[x] != '\0')
-		{
-			arr[y++] = alloc_word(&s[x], c);
-			if (arr[y] == NULL)
-				
-			while (s[x] != '\0' && !is_sep(s[x], c))
-				x++;
-		}
-	}
-	arr[y] = NULL;
-	return (arr);
-}
-int main()
-{
-	ft_split("ilyas majbour 1337 student", ',');
+	words_count = ft_count_words(s, c);
+	array = malloc(sizeof(char *) * (words_count + 1));
+	if (!array)
+		return (NULL);
+	array[words_count] = NULL;
+	if (ft_fill_array(array, s, c, words_count))
+		return (NULL);
+	return (array);
 }
