@@ -6,7 +6,7 @@
 /*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 15:45:51 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/12/02 07:03:37 by ilmajbou         ###   ########.fr       */
+/*   Updated: 2026/12/02 21:43:42 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,8 @@
 //linked list
 typedef struct s_list
 {
-void *content;
-struct s_list *next;
+	void *content;
+	struct s_list *next;
 } t_list;
 
 int ft_isalpha(int c);
