@@ -1,12 +1,20 @@
 #include "libft.h"
 #include <stdio.h>
 
-// <strmapi> && <striteri>
-static void	to_alt_upper(unsigned int i, char *c)
-{
-	if (i % 2 == 0 && *c >= 'a' && *c <= 'z')
-		*c -= 32;
-}
+// <strmapi>
+// static char	to_alt_upper(unsigned int i, char c)
+// {
+// 	if (i % 2 == 0 && c >= 'a' && c <= 'z')
+// 		return (c - 32);
+// 	return (c);
+// }
+
+// <striteri>
+// static void	to_alt_upper(unsigned int i, char *c)
+// {
+// 	if (i % 2 == 0 && *c >= 'a' && *c <= 'z')
+// 		*c -= 32;
+// }
 
 int main(void)
 {
@@ -44,17 +52,16 @@ int main(void)
 	// printf("null   : %p\n", (void *)ft_strmapi(NULL, to_alt_upper));
 
 	// <striteri>
-	char	str[] = "salam ilyas";
-	char	empty[] = "";
-
-	printf("before : %s\n", str);
-	ft_striteri(str, to_alt_upper);
-	printf("after  : %s\n", str);
-	ft_striteri(empty, to_alt_upper);
-	printf("empty  : \"%s\"\n", empty);
-	ft_striteri(NULL, to_alt_upper);
-	ft_striteri(str, NULL);
-	printf("nulls  : OK (no crash)\n");
+	// char	str[] = "salam ilyas";
+	// char	empty[] = "";
+	// printf("before : %s\n", str);
+	// ft_striteri(str, to_alt_upper);
+	// printf("after  : %s\n", str);
+	// ft_striteri(empty, to_alt_upper);
+	// printf("empty  : \"%s\"\n", empty);
+	// ft_striteri(NULL, to_alt_upper);
+	// ft_striteri(str, NULL);
+	// printf("nulls  : OK (no crash)\n");
 
     return (0);
 }

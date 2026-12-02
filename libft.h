@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ilmjbou <ilmajbou@student.1337.ma>         +#+  +:+       +#+        */
+/*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 15:45:51 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/11/30 21:07:30 by ilmjbou          ###   ########.fr       */
+/*   Updated: 2026/12/02 07:03:37 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 #define LIBFT_H
 
 #include <stdlib.h>
+#include <unistd.h>
 
 //linked list
 typedef struct s_list
