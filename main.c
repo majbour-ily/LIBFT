@@ -63,5 +63,8 @@ int main(void)
 	// ft_striteri(str, NULL);
 	// printf("nulls  : OK (no crash)\n");
 
+	// <lstnew>
+
+
     return (0);
 }
