@@ -6,7 +6,7 @@
 /*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 14:53:06 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/10/19 10:52:26 by ilmajbou         ###   ########.fr       */
+/*   Updated: 2026/12/15 17:56:19 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	unsigned char	*d;
 	unsigned char	*s;
 
+	if (!dest && !src)
+		return (NULL);
 	d = (unsigned char *)dest;
 	s = (unsigned char *)src;
 	x = 0;
@@ -28,12 +30,3 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
-/*
-#include <stdio.h>
-int main()
-{
-    char dest[] = "0000 campus rabat";
-    char str[] = "1337 Network";
-    printf("%s", (char *)ft_memcpy(dest, str, 4));
-}
-*/

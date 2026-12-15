@@ -18,10 +18,17 @@
 
 int main(void)
 {
-	// <isalpha>
+	// <memmove>
+	// char dest[] = "0000 campus rabat";
+    // char str[] = "1337 Network";
+    // printf("%s", (char *)ft_memmove(dest, str, 4));
 
+	// <memcpy>
+	// char dest[] = "0000 campus rabat";
+    // char str[] = "1337 Network";
+    // printf("%s", (char *)ft_memcpy(dest, str, 4));
 
-    // <split>
+	// <split>
     // char	*strs[6] = {".salam.....ana...ilyas..", NULL, "", "   ", "   hello   42   ", "hello"};
 	// char	seps[6] = {'.', ' ', ' ', ' ', ' ', '\0'};
 	// char	**res;
@@ -66,8 +73,21 @@ int main(void)
 	// ft_striteri(str, NULL);
 	// printf("nulls  : OK (no crash)\n");
 
-	// <lstnew>
+	// <memset>
+	// typedef struct s_list{
+	// char s1;
+	// int i1;
+	// char s2;
+	// } t_list;
 
+	// t_list mem;
+	// unsigned char  *pstr = &mem;
+	// pstr = pstr +  8;
+	// ft_memset(pstr, 'b', 1);
+
+	// int x = 42;
+    // char str[] = "1337 Network";
+    // printf("%s", (char *)ft_memset(str, 'x', 4));
 
     return (0);
 }
