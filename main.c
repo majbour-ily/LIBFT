@@ -18,6 +18,9 @@
 
 int main(void)
 {
+	// <isalpha>
+
+
     // <split>
     // char	*strs[6] = {".salam.....ana...ilyas..", NULL, "", "   ", "   hello   42   ", "hello"};
 	// char	seps[6] = {'.', ' ', ' ', ' ', ' ', '\0'};
