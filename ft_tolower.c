@@ -6,9 +6,11 @@
 /*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 11:03:19 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/10/14 11:04:59 by ilmajbou         ###   ########.fr       */
+/*   Updated: 2026/12/18 23:40:05 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_tolower(int c)
 {

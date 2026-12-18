@@ -41,16 +41,15 @@ Other rules: `make clean`, `make fclean`, `make re`.
 Use it in your project:
 
 ```bash
-cc -Wall -Wextra -Werror main.c -L. -lft
+cc -Wall -Wextra -Werror main.c ./libft.a
 ```
 
 ## Resources
 
-- [Linux man pages](https://man7.org/linux/man-pages/)
-- [GNU C Library manual](https://www.gnu.org/software/libc/manual/)
-- [cppreference](https://en.cppreference.com/)
-- [codebrowser](https://codebrowser.dev/glibc)
-- [geeksforgeeks](https://www.geeksforgeeks.org)
-- [open-std.org](https://www.open-std.org/jtc1/sc22/wg14/www/projects#9899)
+- **42 Libft subject** — Official project requirements and function specifications.
+- **Linux manual pages** — Local terminal docs (`man 3 strlen`, `man 3 memset`, `man 3 memcpy`, `man 3 memmove`, `man 3 calloc`, etc.).
+- [Creating Libraries in C — randu.org](https://randu.org/tutorials/c/libraries.php) — Creating static libraries with `ar`.
+- [Creating a Library in C — GeeksforGeeks](https://www.geeksforgeeks.org/c/how-do-i-create-a-library-in-c/) — Step-by-step static and shared library workflow.
+- [C standard library — Wikipedia](https://en.wikipedia.org/wiki/C_standard_library) — High-level overview of standard C library headers and implementations.
 
-**AI usage:** AI was used to help understand new concepts I was not familiar with, and to practice improving my prompts. No code was taken from AI: all the code of the library was written by me.
+**AI usage:** Gemini was used to help explain new or complex C concepts when videos or articles were not clear enough. No code was taken from AI: all the code of the library was written by me.

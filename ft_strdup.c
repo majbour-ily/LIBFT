@@ -6,7 +6,7 @@
 /*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 01:28:50 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/10/27 14:51:45 by ilmajbou         ###   ########.fr       */
+/*   Updated: 2026/12/18 23:36:17 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,10 +26,4 @@ char	*ft_strdup(const char *s)
 	ft_memcpy(dest, s, len);
 	return (dest);
 }
-/*
-#include <stdio.h>
-int main()
-{
-	printf("%s", ft_strdup("hello 1337 students"));
-}
-*/
+

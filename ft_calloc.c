@@ -6,7 +6,7 @@
 /*   By: ilmajbou <ilmajbou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 15:33:18 by ilmajbou          #+#    #+#             */
-/*   Updated: 2026/10/19 22:05:56 by ilmajbou         ###   ########.fr       */
+/*   Updated: 2026/12/18 23:28:21 by ilmajbou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,12 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	void	*array;
+	void	*ptr;
 
-	array = malloc(nmemb * size);
-	if (array)
-		ft_bzero(array, nmemb * size);
-	return (array);
+	if (size != 0 && nmemb > (size_t)-1 / size)
+		return (NULL);
+	ptr = malloc(nmemb * size);
+	if (ptr)
+		ft_bzero(ptr, nmemb * size);
+	return (ptr);
 }
