@@ -26,4 +26,3 @@ char	*ft_strdup(const char *s)
 	ft_memcpy(dest, s, len);
 	return (dest);
 }
-
